@@ -13,7 +13,7 @@ O que faz, quando o destino é o repositório PÚBLICO (remoto chamado
      barra `git push --all` e `--mirror`.
   2. Recusa o push se algum commit novo (que o remoto ainda não tem)
      contiver um caminho interno: `historico/`, `docs/revisao-ux/`,
-     `docs/divulgacao/`, `CLAUDE.local.md` ou o `AUDITORIA.md` antigo da raiz.
+     `docs/divulgacao/`, `PRIVADO.local.md`, `CLAUDE.local.md` ou o `AUDITORIA.md` antigo da raiz.
 Para qualquer outro remoto (ex.: `historico`, o repositório privado) não
 bloqueia nada.
 
@@ -27,7 +27,7 @@ import sys
 
 ZERO = "0" * 40
 # Caminhos internos que nunca podem aparecer num commit enviado ao público.
-PROIBIDOS = ["historico", "docs/revisao-ux", "docs/divulgacao", "CLAUDE.local.md", "AUDITORIA.md"]
+PROIBIDOS = ["historico", "docs/revisao-ux", "docs/divulgacao", "PRIVADO.local.md", "CLAUDE.local.md", "AUDITORIA.md"]
 
 
 def git(*args):

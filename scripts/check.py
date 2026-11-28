@@ -125,14 +125,14 @@ def check_test(cmd, release, hint=""):
     return True, count, ""
 
 
-# Pastas internas (fora do git, CLAUDE.md regra 3): um arquivo versionado não aponta para nada lá dentro, porque
+# Pastas internas (fora do git, AGENTS.md regra 3): um arquivo versionado não aponta para nada lá dentro, porque
 # quem clona o repositório não tem essas pastas. A busca é por texto, em cada linha.
 INTERNAL = ("docs/revisao-ux/", "historico/")
 # Únicos lugares que podem citar as pastas: os que dizem que elas são internas ou as mantêm fora do git.
 # {arquivo: trechos}: com None, o arquivo inteiro; senão, só as linhas que contêm um dos trechos.
 INTERNAL_OK = {
     ".gitignore": None,                    # é quem tira as pastas do git
-    "CLAUDE.md": None,                     # a regra 3 e o mapa das pastas
+    "AGENTS.md": None,                     # a regra 3 e o mapa das pastas
     ".claude/agents/gk2-worker.md": None,  # as mesmas regras, para os agentes
     "scripts/git-hooks/pre-push": None,    # a trava do push lista os caminhos proibidos
     "scripts/check.py": None,              # esta conferência

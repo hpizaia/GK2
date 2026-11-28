@@ -4,7 +4,7 @@ Planejador de crafting de Graveyard Keeper 2 (pt-BR e inglês): uma página HTML
 Claude Artifact, mais um site de apresentação. Repositório PÚBLICO `hpizaia/GK2`: tudo que é versionado
 qualquer um lê. Dono: Hugo, brasileiro, não programador. Responda em português do Brasil, frases curtas,
 sem jargão. Antes de começar, leia "Onde estamos" em `docs/projeto/BACKLOG.md` (é lá que fica o status).
-Se existir `CLAUDE.local.md` (privado, fora do git), leia também.
+Se existir `PRIVADO.local.md` (privado, fora do git), leia também. Não use o nome `CLAUDE.local.md`: na Matrix ele faz o Claude deixar de ler os `AGENTS.md`.
 
 ## Regras fixas
 
@@ -15,7 +15,7 @@ Se existir `CLAUDE.local.md` (privado, fora do git), leia também.
    outra branch. As branches locais `backup-main-pre-rewrite` e `historico` têm o histórico antigo, com
    documentos internos: nunca vão para o `origin`. A trava `scripts/git-hooks/pre-push` recusa isso; num
    clone novo, ative com `git config core.hooksPath scripts/git-hooks`.
-3. **Internos nunca no GitHub:** `historico/`, `docs/revisao-ux/`, `CLAUDE.local.md`. Arquivo versionado
+3. **Internos nunca no GitHub:** `historico/`, `docs/revisao-ux/`, `PRIVADO.local.md`. Arquivo versionado
    (código, comentário, teste, doc) não aponta para arquivos dentro delas (quem clona não abre).
 4. **Nada sai sem pedido do Hugo:** commit, push, release, publicação de artifact, e-mail, post,
    comentário, compartilhamento.

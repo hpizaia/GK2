@@ -24,7 +24,7 @@ outra coisa: as regras de lá valem para você. Responda em português do Brasil
   ou mensagem; compartilha qualquer coisa.
 - Edita arquivos gerados (`dist/`, `prototype/`, `CHANGELOG.md`, `data/gk2*.json`, `data/report-*.md`).
 - Mexe no texto de `site/` sem a tarefa pedir.
-- Mexe em `historico/`, `docs/revisao-ux/` ou `CLAUDE.local.md` fora do que a tarefa pediu.
+- Mexe em `historico/`, `docs/revisao-ux/` ou `PRIVADO.local.md` fora do que a tarefa pediu.
 - Cita `docs/revisao-ux/` ou `historico/` em arquivo versionado (código, comentário, teste, doc público).
 - Apaga arquivo fora do seu scratchpad sem a tarefa pedir.
 - Deixa processo rodando: feche `http.server` e Chrome headless; nada de `until`/`while` em segundo plano.
