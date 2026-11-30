@@ -13,7 +13,7 @@ Atualizado em 29/11/2026 (MTX-10). Fatos que mudam: estado e decisões em vigor.
 ## Decisões em vigor
 As decisões sobre o app (cartão "Próximo passo", modo "No jogo", visual com a cara do jogo, metas, aba Tecnologias, ícone) estão no `AGENTS.md` § Decisões do Hugo. A ordem "primeiro cortes e consertos, depois a UI" está no `docs/projeto/BACKLOG.md` § Onde estamos.
 
-1. 01/11/2026: sem backup extra. Time Machine, Google Drive e GitHub bastam; não propor backup.
+1. 01/11/2026: sem backup extra. Time Machine e GitHub bastam (o Google Drive deixou de espelhar a pasta em 28/11/2026, decisão 67 da reestruturação); não propor backup.
 2. 01/11/2026: o que não é mais usado pode ser apagado, menos as pastas internas (o cuidado está no `PRIVADO.local.md`). Sempre com a lista e o ok do Hugo antes.
 
 ## Pendências abertas
